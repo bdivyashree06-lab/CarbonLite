@@ -1,0 +1,6 @@
+{
+  "name": "CarbonLite",
+  "description": "MSME carbon footprint calculator, buyer-ready GHG supplier report, and ROI-ranked emissions reduction planner for Indian factories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
